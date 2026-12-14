@@ -22,7 +22,7 @@
   --fs-h2: calc(18px * var(--fs-scale));
   --fs-body: calc(14px * var(--fs-scale));
   --fs-meta: calc(12.5px * var(--fs-scale));
-  --card-bg: linear-gradient(145deg, rgba(255, 255, 255, 0.78) 0%, rgba(255, 255, 255, 0.52) 100%);
+  --card-bg: linear-gradient(145deg, rgba(255, 255, 255, 0.58) 0%, rgba(255, 255, 255, 0.32) 100%);
   --glass-border: rgba(255, 255, 255, 0.88);
   --glass-shadow: 0 12px 34px rgba(107, 150, 103, 0.1), 0 2px 8px rgba(0, 0, 0, 0.03), inset 0 1.5px 1px rgba(255, 255, 255, 0.94), inset 0 -8px 20px rgba(107, 150, 103, 0.06);
   --pill-bg: rgba(255, 255, 255, 0.76);
@@ -54,7 +54,7 @@ html[data-theme="dark"] {
 [hidden] { display: none !important; }
 html { scroll-behavior: smooth; }
 body {
-  font-family: "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
   font-size: var(--fs-body);
   color: var(--text-main);
   background: linear-gradient(160deg, var(--bg-start) 0%, var(--bg-mid) 55%, var(--bg-end) 100%);
@@ -410,7 +410,7 @@ body[data-trans="none"] .module-section { opacity: 1; transform: none; filter: n
   margin-left: 6px;
 }
 .section-head.space-between { justify-content: space-between; flex-wrap: wrap; }
-.section-head h2 { font-family: "Noto Serif SC", "Songti SC", "STSong", Georgia, serif; font-size: var(--fs-h2); font-weight: 600; color: var(--text-main); letter-spacing: 0.2px; }
+.section-head h2 { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif; font-size: var(--fs-h2); font-weight: 600; color: var(--text-main); letter-spacing: 0.2px; }
 .section-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--primary); box-shadow: 0 0 0 4px var(--accent-soft); flex-shrink: 0; }
 
 /* 视觉居中对齐模式 */
@@ -483,7 +483,7 @@ body[data-harmony="unified"] .status-badge.busy { background: rgba(158, 194, 144
 }
 .hero-info { flex: 1; min-width: 240px; }
 .name-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
-.cn-name { font-family: "Noto Serif SC", "Songti SC", "STSong", Georgia, serif; font-size: var(--fs-h1); font-weight: 700; letter-spacing: 0.4px; }
+.cn-name { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif; font-size: var(--fs-h1); font-weight: 700; letter-spacing: 0.4px; }
 .badge-pill {
   font-size: 13px; padding: 3px 10px; border-radius: 999px;
   background: var(--accent-soft); color: var(--text-main); font-weight: 500;
@@ -724,13 +724,13 @@ body[data-harmony="unified"] .status-badge.busy { background: rgba(158, 194, 144
   cursor: pointer; transition: opacity 0.55s ease, visibility 0.55s ease;
 }
 .intro-overlay.is-hidden { opacity: 0; visibility: hidden; pointer-events: none; }
-.intro-greeting { font-family: "Noto Serif SC", "Songti SC", "STSong", Georgia, serif; font-size: clamp(36px, 7vw, 64px); font-weight: 600; color: var(--primary); margin-bottom: 10px; }
+.intro-greeting { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif; font-size: clamp(36px, 7vw, 64px); font-weight: 600; color: var(--primary); margin-bottom: 10px; }
 .intro-hint { font-size: 14px; color: var(--text-sub); letter-spacing: 1px; }
 
 .hub-panel { margin-bottom: 18px; }
 .hub-head-row { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
 .hub-kicker { font-size: 11.5px; color: var(--primary); letter-spacing: 1.8px; font-weight: 700; margin-bottom: 4px; text-transform: uppercase; }
-.hub-title { font-family: "Noto Serif SC", "Songti SC", "STSong", Georgia, serif; font-size: calc(22px * var(--fs-scale)); font-weight: 600; margin-bottom: 0; }
+.hub-title { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif; font-size: calc(22px * var(--fs-scale)); font-weight: 600; margin-bottom: 0; }
 .hub-all-btn {
   padding: 7px 14px; border-radius: 999px; border: 1px solid var(--pill-border);
   background: var(--accent-soft); color: var(--primary); font-size: 12.5px; font-weight: 600;
@@ -788,7 +788,7 @@ body[data-harmony="unified"] .status-badge.busy { background: rgba(158, 194, 144
   
   <div class="floating-controls">
       <button id="toggle-fx" class="ctrl-btn" type="button">✨ 特效开</button>
-      
+      <button id="toggle-theme" class="ctrl-btn" type="button">🌙 夜间</button>
     </div>
   <main class="page-wrapper no-nav">
     <div class="top-status-strip">
@@ -855,9 +855,9 @@ body[data-harmony="unified"] .status-badge.busy { background: rgba(158, 194, 144
             <div class="tag-cloud"><span class="tag-pill green">砂金</span><span class="tag-pill green">布兰特</span><span class="tag-pill green">虚空万藏</span><span class="tag-pill green">加拉赫</span></div>
           </div>
             <div class="dream-group boundary-box" data-category="boundary">
-              <div><div class="boundary-label">不再扩同类 / 禁区</div><div class="tag-cloud"><span class="tag-pill ban">角色 A</span></div></div>
-              <div><div class="boundary-label" style="color:var(--text-main)">选拒 / 谨慎扩列</div><div class="tag-cloud"><span class="tag-pill warn">角色 C</span></div></div>
-              <p class="boundary-open">其他角色欢迎交流！</p>
+              
+              
+              <p class="boundary-open">欢迎来玩</p>
             </div>
           </div>
         </section>
